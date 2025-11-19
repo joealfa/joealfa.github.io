@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Work — Jefferson A</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.png" type="image/png" sizes="32x32" />
+    <meta name="description" content="Selected projects by Jefferson A, senior software engineer." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Outfit:wght@360;460;550;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css?v=12" />
+</head>
+
+<body class="subpage">
+    <header class="nav" id="site-nav"></header>
+
+    <main class="page-main" id="main">
+        <div class="container">
+            <header class="page-header">
+                <p class="eyebrow">Work</p>
+                <h1 class="page-title">Projects</h1>
+                <p class="page-lead">Applications and tools I designed and built, from a published editor extension to cloud and desktop systems.</p>
+            </header>
+            <div class="projects-grid">
+
+                <article class="project-card" id="smarthome">
+                    <div class="project-image floor-plan" onclick="openSmartHomeModal()">
+                        <svg viewBox="0 0 640 400" role="img" aria-label="Smart home floor plan with a few lights on">
+                            <rect width="640" height="400" fill="#1b1916" />
+                            <g fill="none" stroke="#efe8dc" stroke-width="3">
+                                <rect x="40" y="36" width="560" height="328" rx="6" />
+                                <path d="M250 36v328M440 36v168M40 196h210M250 248h190M440 220h160" />
+                            </g>
+                            <g fill="#efe8dc" font-family="Outfit, sans-serif" font-size="15">
+                                <text x="58" y="68">Kitchen</text>
+                                <text x="268" y="68">Living</text>
+                                <text x="458" y="68">Study</text>
+                                <text x="58" y="228">Hall</text>
+                                <text x="268" y="280">Bedroom</text>
+                                <text x="458" y="252">Bath</text>
+                            </g>
+                            <g>
+                                <circle cx="130" cy="120" r="9" fill="#e7c27a" />
+                                <circle cx="340" cy="130" r="9" fill="#3c4642" />
+                                <circle cx="530" cy="120" r="9" fill="#e7c27a" />
+                                <circle cx="140" cy="300" r="9" fill="#3c4642" />
+                                <circle cx="340" cy="330" r="9" fill="#e7c27a" />
+                                <circle cx="530" cy="310" r="9" fill="#3c4642" />
+                            </g>
+                        </svg>
+                        <div class="project-overlay">
+                            <span class="project-status">Demo</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Smart Home</h3>
+                        <p class="project-description">
+                            A full-stack floor plan for controlling room lighting. Click a room to toggle its light,
+                            and every open browser stays in sync through SignalR. An MCP server exposes the same
+                            controls so an assistant can ask which rooms are off and turn lights on or off.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">.NET</span>
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">SignalR</span>
+                            <span class="tech-badge">EF Core</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" onclick="openSmartHomeModal(); return false;"
+                                aria-label="View Smart Home floor plan">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                                View floor plan
+                            </a>
+                            <a href="https://github.com/joealfa/smart-home" class="project-link" target="_blank"
+                                rel="noopener" aria-label="View Smart Home source code">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 1: Developer Tools VS Code Extension -->
+                <article class="project-card" id="devtools">
+                    <div class="project-image" onclick="openDevToolsModal()">
+                        <img src="images/dev-tools-generate-password.jpg" alt="Developer Tools VS Code Extension" loading="lazy" />
+                        <div class="project-overlay">
+                            <span class="project-status">Published</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Developer Tools — VS Code Extension</h3>
+                        <p class="project-description">
+                            A productivity extension for Visual Studio Code with lightweight tools for generating 
+                            UUIDs, GUIDs, secure passwords, and inline code notes. Features multiple cursor support, 
+                            persistent notes with line tracking, import/export functionality, and customizable 
+                            keyboard shortcuts.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">VS Code API</span>
+                            <span class="tech-badge">Webview</span>
+                            <span class="tech-badge">esbuild</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" onclick="openDevToolsModal(); return false;"
+                                aria-label="View Developer Tools screenshots">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                                View Screenshots
+                            </a>
+                            <a href="https://marketplace.visualstudio.com/items?itemName=joealfa.developer-utilities" 
+                                class="project-link" target="_blank" rel="noopener" 
+                                aria-label="View Developer Tools on VS Code Marketplace">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                Marketplace
+                            </a>
+                            <a href="https://github.com/joealfa/developer-tools" class="project-link" target="_blank"
+                                rel="noopener" aria-label="View Developer Tools source code">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Employee Management System -->
+                <article class="project-card" id="ems">
+                    <div class="project-image" onclick="openEMSModal()">
+                        <img class="ems-image" src="images/ems-dashboard.jpg" alt="Employee Management System" loading="lazy"
+                            style="width: 100%; height: 100%; background: #fff; display: block;" />
+                        <div class="project-overlay">
+                            <span class="project-status">Active</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Employee Management System</h3>
+                        <p class="project-description">
+                            A modern desktop HR management application built with Electron for tracking employee
+                            records, document management, and organizational data. Features Clean Architecture,
+                            dark theme support, and cross-platform compatibility for Windows, macOS, and Linux.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Electron</span>
+                            <span class="tech-badge">React 19</span>
+                            <span class="tech-badge">.NET 9</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">Material-UI</span>
+                            <span class="tech-badge">SQLite</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" onclick="openEMSModal(); return false;"
+                                aria-label="View Employee Management System screenshots">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                                View Screenshots
+                            </a>
+                            <a href="https://github.com/joealfa/ems-project" class="project-link" target="_blank"
+                                rel="noopener" aria-label="View Employee Management System source code">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: Fortune Lab -->
+                <article class="project-card" id="fortunelab">
+                    <div class="project-image" onclick="openFortuneLabModal()">
+                        <img src="images/flab-decode-jackpot.jpg" alt="Fortune Lab - Decode Jackpot" loading="lazy" />
+                        <div class="project-overlay">
+                            <span class="project-status">Active</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Fortune Lab — Decode Jackpot</h3>
+                        <p class="project-description">
+                            An intelligent lottery analysis tool that uses machine learning algorithms to identify
+                            patterns and trends. Features historical data visualization, probability calculations,
+                            and predictive modeling.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Azure ML</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" onclick="openFortuneLabModal(); return false;"
+                                aria-label="View Fortune Lab screenshots">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                View Screenshots
+                            </a>
+                            <a href="https://github.com/joealfa/flab-decode-jackpot" class="project-link"
+                                target="_blank" rel="noopener" aria-label="View Fortune Lab source code">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4: Snap POS -->
+                <article class="project-card" id="snappos">
+                    <div class="project-image" onclick="openSnapPOSModal()">
+                        <img src="images/snappos.jpg" alt="SnapPOS - Point of Sale Interface" loading="lazy" />
+                        <div class="project-overlay">
+                            <span class="project-status">Active</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">SnapPOS — Point of Sale System</h3>
+                        <p class="project-description">
+                            Modern Point of Sale system with .NET 9.0 backend and React 19 frontend. Features
+                            product catalog management, real-time sales processing, transaction history, and
+                            comprehensive reporting. Built with Clean Architecture, API versioning, and type-safe
+                            TypeScript clients generated via Kiota from OpenAPI specs.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">.NET 9.0</span>
+                            <span class="tech-badge">React 19</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">Vite</span>
+                            <span class="tech-badge">OpenAPI</span>
+                            <span class="tech-badge">Kiota</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" onclick="openSnapPOSModal(); return false;"
+                                aria-label="View SnapPOS screenshots">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                                View Screenshots
+                            </a>
+                            <a href="https://github.com/joealfa/snap-pos" class="project-link" target="_blank"
+                                rel="noopener" aria-label="View SnapPOS source code">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 5: Employee Management System V2 -->
+                <article class="project-card" id="emsv2">
+                    <div class="project-image" onclick="openEMSV2Modal()">
+                        <img src="images/emsv2-dashboard-darktheme.jpg" alt="Employee Management System V2" loading="lazy" />
+                        <div class="project-overlay">
+                            <span class="project-status">In Development</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Employee Management System V2</h3>
+                        <p class="project-description">
+                            A modern cloud-based HR management system built with Clean Architecture. Features 
+                            comprehensive employee management, document storage via Azure Blob Storage, 
+                            JWT authentication, and auto-generated TypeScript API clients. Includes AG Grid 
+                            for advanced data visualization and Chakra-UI for a polished user experience.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">.NET 10</span>
+                            <span class="tech-badge">React 19</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">Vite</span>
+                            <span class="tech-badge">Chakra-UI</span>
+                            <span class="tech-badge">AG Grid</span>
+                            <span class="tech-badge">Azure Blob</span>
+                            <span class="tech-badge">EF Core</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" onclick="openEMSV2Modal(); return false;"
+                                aria-label="View EMS V2 screenshots">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                                View Screenshots
+                            </a>
+                            <a href="https://github.com/joealfa/ems-v2" class="project-link" target="_blank"
+                                rel="noopener" aria-label="View EMS V2 source code">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+
+                <!-- Project 6: MCP Server Interactive -->
+                <article class="project-card" id="mcp">
+                    <div class="project-image" onclick="openMCPModal()">
+                        <video autoplay muted loop playsinline
+                            style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                            <source src="https://raw.githubusercontent.com/joealfa/blog/main/assets/videos/mcp-server-interactive.mp4" type="video/mp4" />
+                        </video>
+                        <div class="project-overlay">
+                            <span class="project-status">Published</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">MCP Interactive Server</h3>
+                        <p class="project-description">
+                            A Python MCP server that renders fully interactive HTML applications directly inside
+                            AI chat hosts like VS Code GitHub Copilot Chat and Claude Desktop. Features live UI
+                            panels including Poll/Survey, Quiz/Trivia, Kanban Board, and System Monitor —
+                            all without leaving the conversation.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">FastMCP</span>
+                            <span class="tech-badge">FastAPI</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">Vite</span>
+                            <span class="tech-badge">MCP SDK</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" onclick="openMCPModal(); return false;"
+                                aria-label="Watch MCP Interactive Server demo">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                                </svg>
+                                Watch Demo
+                            </a>
+                            <a href="https://joealfa.github.io/blog/2026/03/06/mcp-server/" class="project-link"
+                                target="_blank" rel="noopener" aria-label="Read MCP Server blog post">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                Blog Post
+                            </a>
+                            <a href="https://github.com/joealfa/mcp-server-interactive" class="project-link"
+                                target="_blank" rel="noopener" aria-label="View MCP Server source code">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- SnapPOS Modal -->
+    <div id="snapposModal" class="modal" onclick="closeSnapPOSModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="modal-close" onclick="closeSnapPOSModal()">&times;</span>
+            <h2 class="modal-title">SnapPOS Screenshots</h2>
+            <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <div class="carousel-track" id="modalCarouselTrack">
+                        <div class="carousel-slide active">
+                            <img src="images/snappos.jpg" alt="SnapPOS - Point of Sale Interface" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/snappos-product.jpg" alt="SnapPOS - Product Management" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/snappos-sales.jpg" alt="SnapPOS - Sales History" />
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-indicators" id="modalCarouselIndicators">
+                    <button class="indicator active" aria-label="View POS screen"></button>
+                    <button class="indicator" aria-label="View Products screen"></button>
+                    <button class="indicator" aria-label="View Sales screen"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fortune Lab Modal -->
+    <div id="fortunelabModal" class="modal" onclick="closeFortuneLabModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="modal-close" onclick="closeFortuneLabModal()">&times;</span>
+            <h2 class="modal-title">Fortune Lab Screenshots</h2>
+            <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <div class="carousel-track" id="fortunelabCarouselTrack">
+                        <div class="carousel-slide active">
+                            <img src="images/flab-decode-jackpot.jpg" alt="Fortune Lab - Home Screen" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/flab-decode-jackpot-scrap.jpg" alt="Fortune Lab - Data Scraping" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/flab-decode-jackpot-analysis.jpg" alt="Fortune Lab - Analysis Dashboard" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/flab-decode-jackpot-save-result.jpg" alt="Fortune Lab - Save Results" />
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-indicators" id="fortunelabCarouselIndicators">
+                    <button class="indicator active" aria-label="View Home screen"></button>
+                    <button class="indicator" aria-label="View Data Scraping screen"></button>
+                    <button class="indicator" aria-label="View Analysis screen"></button>
+                    <button class="indicator" aria-label="View Save Results screen"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Developer Tools Modal -->
+    <div id="devtoolsModal" class="modal" onclick="closeDevToolsModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="modal-close" onclick="closeDevToolsModal()">&times;</span>
+            <h2 class="modal-title">Developer Tools Screenshots</h2>
+            <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <div class="carousel-track" id="devtoolsCarouselTrack">
+                        <div class="carousel-slide active">
+                            <img src="images/dev-tools-generate-password.jpg" alt="Developer Tools - Password Generator" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/dev-tools-insert-uuid.jpg" alt="Developer Tools - Insert UUID" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/dev-tools-add-notes.jpg" alt="Developer Tools - Add Notes" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/dev-tools-vscode-marketplace.jpg" alt="Developer Tools - VS Code Marketplace" />
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-indicators" id="devtoolsCarouselIndicators">
+                    <button class="indicator active" aria-label="View Password Generator"></button>
+                    <button class="indicator" aria-label="View Insert UUID"></button>
+                    <button class="indicator" aria-label="View Add Notes"></button>
+                    <button class="indicator" aria-label="View Marketplace"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- EMS Modal -->
+    <div id="emsModal" class="modal" onclick="closeEMSModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="modal-close" onclick="closeEMSModal()">&times;</span>
+            <h2 class="modal-title">Employee Management System Screenshots</h2>
+            <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <div class="carousel-track" id="emsCarouselTrack">
+                        <div class="carousel-slide active">
+                            <img src="images/ems-dashboard.jpg" alt="EMS - Dashboard" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/ems-employees.jpg" alt="EMS - Employee List" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/ems-employees-details.jpg" alt="EMS - Employee Details" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/ems-employees-add.jpg" alt="EMS - Add Employee" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/ems-dashboard-dark-theme.jpg" alt="EMS - Dashboard Dark Theme" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/ems-upload-documents-dark-theme.jpg"
+                                alt="EMS - Upload Documents Dark Theme" />
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-indicators" id="emsCarouselIndicators">
+                    <button class="indicator active" aria-label="View Dashboard"></button>
+                    <button class="indicator" aria-label="View Employee List"></button>
+                    <button class="indicator" aria-label="View Employee Details"></button>
+                    <button class="indicator" aria-label="View Add Employee"></button>
+                    <button class="indicator" aria-label="View Dark Theme Dashboard"></button>
+                    <button class="indicator" aria-label="View Upload Documents"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- EMS V2 Modal -->
+    <div id="emsv2Modal" class="modal" onclick="closeEMSV2Modal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="modal-close" onclick="closeEMSV2Modal()">&times;</span>
+            <h2 class="modal-title">Employee Management System V2 Screenshots</h2>
+            <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <div class="carousel-track" id="emsv2CarouselTrack">
+                        <div class="carousel-slide active">
+                            <img src="images/emsv2-dashboard-darktheme.jpg" alt="EMS V2 - Dashboard Dark Theme" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/emsv2-dashboard-lighttheme.jpg" alt="EMS V2 - Dashboard Light Theme" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/emsv2-dashboard-persons-add.jpg" alt="EMS V2 - Add Person" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/emsv2-dashboard-persons-view-edit.jpg" alt="EMS V2 - Edit Person" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/emsv2-dashboard-persons-view.jpg" alt="EMS V2 - View Person" />
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/emsv2-dashboard-persons.jpg" alt="EMS V2 - Persons List" />
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-indicators" id="emsv2CarouselIndicators">
+                    <button class="indicator active" aria-label="View Dashboard Dark"></button>
+                    <button class="indicator" aria-label="View Dashboard Light"></button>
+                    <button class="indicator" aria-label="View Add Person"></button>
+                    <button class="indicator" aria-label="View Edit Person"></button>
+                    <button class="indicator" aria-label="View Person Details"></button>
+                    <button class="indicator" aria-label="View Persons List"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="smarthomeModal" class="modal" onclick="closeSmartHomeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="modal-close" onclick="closeSmartHomeModal()">&times;</span>
+            <h2 class="modal-title">Smart Home — Floor plan</h2>
+            <div class="floor-plan-stage">
+                <svg viewBox="0 0 640 400" role="img" aria-label="Smart home floor plan with a few lights on">
+                    <rect width="640" height="400" fill="#1b1916" />
+                    <g fill="none" stroke="#efe8dc" stroke-width="3">
+                        <rect x="40" y="36" width="560" height="328" rx="6" />
+                        <path d="M250 36v328M440 36v168M40 196h210M250 248h190M440 220h160" />
+                    </g>
+                    <g fill="#efe8dc" font-family="Outfit, sans-serif" font-size="15">
+                        <text x="58" y="68">Kitchen</text>
+                        <text x="268" y="68">Living</text>
+                        <text x="458" y="68">Study</text>
+                        <text x="58" y="228">Hall</text>
+                        <text x="268" y="280">Bedroom</text>
+                        <text x="458" y="252">Bath</text>
+                    </g>
+                    <g>
+                        <circle cx="130" cy="120" r="9" fill="#e7c27a" />
+                        <circle cx="340" cy="130" r="9" fill="#3c4642" />
+                        <circle cx="530" cy="120" r="9" fill="#e7c27a" />
+                        <circle cx="140" cy="300" r="9" fill="#3c4642" />
+                        <circle cx="340" cy="330" r="9" fill="#e7c27a" />
+                        <circle cx="530" cy="310" r="9" fill="#3c4642" />
+                    </g>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- MCP Server Modal -->
+    <div id="mcpModal" class="modal" onclick="closeMCPModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="modal-close" onclick="closeMCPModal()">&times;</span>
+            <h2 class="modal-title">MCP Interactive Server — Demo</h2>
+            <div style="width: 100%; background: #000; border-radius: 8px; overflow: hidden;">
+                <video id="mcpVideo" controls style="width: 100%; display: block; max-height: 70vh;">
+                    <source src="https://raw.githubusercontent.com/joealfa/blog/main/assets/videos/mcp-server-interactive.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer home-footer" id="site-footer"></footer>
+
+    <script src="js/nav.js?v=2"></script>
+    <script src="js/main.js?v=4"></script>
+</body>
+
+</html>
